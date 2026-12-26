@@ -1,5 +1,6 @@
 const http = require("node:http");
-const PORT = 3000;
+const dotenv = require("dotenv").config();
+const portn = Number(process.env.PORT)
 
 const server = http.createServer((req,res)=>{
         res.writeHead(200,
@@ -8,6 +9,6 @@ const server = http.createServer((req,res)=>{
 
     })
 
-server.listen(PORT,()=>{
-    console.log(`Server is running on http://localhost:${PORT}`)
+server.listen(portn,()=>{
+    console.log(`Server is running on http://localhost:${portn}`)
 })
