@@ -4,10 +4,10 @@ const PORT = 3000;
 const server = http.createServer((req,res)=>{
         res.writeHead(200,
             {'Content-type':'text/plain'})
-        res.end("Main")
+        res.end("Welcome to Main Menu")
 
     })
 
 server.listen(PORT,()=>{
-    console.log(`Server is running on port ${PORT}`)
+    console.log(`Server is running on http://localhost:${PORT}`)
 })
